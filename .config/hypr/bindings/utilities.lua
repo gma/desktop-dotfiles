@@ -16,3 +16,7 @@ end
 hl.bind("SUPER + Print", screenshot("output"))
 hl.bind("SUPER + CTRL + Print", screenshot("window"))
 hl.bind("SUPER + CTRL + SHIFT + Print", screenshot("region"))
+
+-- Annotating the screen
+
+hl.bind("SUPER + A", hl.dsp.exec_cmd("wayscriber --daemon-toggle"))
